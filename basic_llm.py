@@ -22,7 +22,7 @@ while True:
     response = completion(
         model="openai/gpt-oss-120b",
         messages=messages,
-        api_key=os.getenv("OPEN_API_GROQ"),
+        api_key=os.getenv("GROQ_API_KEY"),
     )
 
     answer = response.choices[0].message.content
